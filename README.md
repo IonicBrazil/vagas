@@ -11,6 +11,8 @@ Espaço para a divulgação de vagas para desenvolvedores via _issues_ do Github
 
 Vagas disponíveis em https://github.com/frontendbr/vagas/issues
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/IonicBrazil/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 
 ### Cadastrando uma vaga
 
